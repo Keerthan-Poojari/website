@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat App UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="header">
+    <div class="avatar"></div>
+    <div class="info">
+      <h3>ChatBot</h3>
+      <span class="status">online</span>
+    </div>
+<div class="avatar-wrapper">
+  <img id="profilePic" src="profile.jpg" alt="Profile">
+  <input type="file" id="uploadPic" accept="image/*" hidden>
+</div>
+  </div>
+
+  <div class="chat-area" id="chatArea">
+    <div class="message received">Hello 👋</div>
+    <div class="message received">This is a WhatsApp-style UI</div>
+  </div>
+
+  <div class="input-area">
+    <input type="text" id="messageInput" placeholder="Type a message..." onkeydown="handleEnter(event)">
+    <button onclick="sendMessage()">➤</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
